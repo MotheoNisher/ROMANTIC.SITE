@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>💖 Our Love Journey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 💌 ENVELOPE SCREEN -->
+<div id="envelope-screen" class="screen">
+    <div class="envelope" onclick="openEnvelope()">
+        💌 Open Me Bunnahhh
+        <p class="hint">Tap to unlock our love story…</p>
+    </div>
+</div>
+
+<!-- 🔐 PASSWORD SCREEN -->
+<div id="password-screen" class="screen hidden">
+    <h2>🔐 Secret Password Gate</h2>
+    <p>Only you can unlock this love ❤️</p>
+
+    <input type="password" id="passwordInput" placeholder="Enter secret word">
+    <button onclick="checkPassword()">Unlock</button>
+</div>
+
+<!-- 💖 MAIN CONTENT -->
+<div id="main-content" class="hidden">
+
+    <h1>💖 Welcome My Love</h1>
+    <p class="intro">You are my peace, my happiness, my forever....ALWAYS KNOW THAT BUNNAHHH❤️</p>
+
+    <!-- NAV -->
+    <div class="nav">
+        <button onclick="showSection('gallery')">📸 Photos</button>
+        <button onclick="showSection('timeline')">💫 Timeline</button>
+        <button onclick="showSection('reasons')">💌 Reasons</button>
+        <button onclick="showFinal()">💖 Final Message</button>
+    </div>
+
+    <!-- 📸 GALLERY -->
+    <div id="gallery" class="section">
+        <h2>📸 Our Memories</h2>
+
+        <img class="photo" src="photo/Image (1).jfif">
+        <img class="photo" src="photo/Image (2).jfif">
+        <img class="photo" src="photo/Image (3).jfif">
+        <img class="photo" src="photo/Image.jfif">
+    </div>
+
+    <!-- 💫 TIMELINE -->
+    <div id="timeline" class="section hidden">
+        <h2>💫 Love Timeline</h2>
+        <ul>
+            <li>✨ The day we met</li>
+            <li>💬 The day we started talking</li>
+            <li>❤️ The day I fell for you</li>
+            <li>💍 Our forever future</li>
+        </ul>
+    </div>
+
+    <!-- 💌 REASONS -->
+    <div id="reasons" class="section hidden">
+        <h2>💌 Reasons I Love You</h2>
+
+        <div class="reasons-container">
+
+            <div class="reason-card" onclick="showReason(this)">
+                ❤️
+                <p class="reason-text hidden">You make me feel so much safe.</p>
+            </div>
+
+            <div class="reason-card" onclick="showReason(this)">
+                ❤️
+                <p class="reason-text hidden">You understand me deeply,more than i do.</p>
+            </div>
+
+            <div class="reason-card" onclick="showReason(this)">
+                ❤️
+                <p class="reason-text hidden">You are my happiness,big time...eventhough hale le hale you hurt me.</p>
+            </div>
+
+            <div class="reason-card" onclick="showReason(this)">
+                ❤️
+                <p class="reason-text hidden">I choose you every day without having to think it through bunnybearrr.</p>
+            </div>
+
+             <div class="reason-card" onclick="showReason(this)">
+                ❤️
+                <p class="reason-text hidden">There are so many more reasons ,cant fit all of them here....</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 💖 FINAL MESSAGE -->
+    <div id="final-message" class="section hidden">
+        <p>💖>If I had to choose again, I’d still choose you — every lifetime ❤️</p>
+        <p>You are my calm, my happiness, my forever.</p>
+        <p> Actually Bunnybearr I’ve been wanting to say this again.....
+
+First, I want to truly, deeply apologize for everything I have done that has hurt you. I know there are moments where my words, my actions, and my emotions became too heavy for you to carry. I know I caused you pain emotionally, mentally, and even to the point where you broke down. And knowing that you went through that because of me… it breaks me. I am so sorry, my love. I never wanted to be the reason for your tears or your pain. 🥺💔
+
+We’ve been through so much… breaking up, coming back, losing each other, finding each other again. It has been a cycle of love and pain, confusion and hope. But even through all of that, one thing I cannot deny is that what I feel for you has always been real. And sometimes I truly believe that maybe God has been holding our story in His hands shaping us through the breaking and rebuilding, showing us that there is something deeper between us than we understand. 🙏❤️
+
+I love you… so much it scares me sometimes. Ke a go rata ka pelo yotlhe yame. Even in my mistakes, even in my brokenness, my love for you has never been fake. You are not just someone I loved you are someone who changed me, someone who still lives in my heart no matter what happens between us.
+
+I appreciate you more than I can ever explain. The way you care, the way you love, even the way you hurt and feel deeply… it all means something to me. You are not replaceable in my heart. 🥺
+
+And I forgive you too… fully. Not because it didn’t hurt, but because I don’t want to live carrying pain anymore. Ke a go itshwarela tsotlhe tse di ntshitseng pelo bohloko. I want peace between us. I want us to breathe again without pain sitting between every memory.
+
+I don’t know what the future fully holds for us, but if there is still a chance… I hope we choose each other differently this time. Not through pain, not through leaving and returning… but through understanding, patience, and real commitment. A love that doesn’t keep breaking, but heals instead. 💔➡️❤️
+
+And my love… I just need you to know this last thing…
+
+I appreciate the life you give me. I really do. And ever since we found our way back to each other again, I’m starting to see that man I fell in love with from the very beginning… that version of you I never stopped holding onto in my heart. 🥺❤️
+
+It feels like my heart is finally remembering why it chose you in the first place.
+
+I hope, with everything in me, that things go smoothly for us from now on… that we learn how to love each other gently, protect each other’s hearts, and stop hurting where it matters most.
+
+And if God allows it… I hope it’s you and me until the very end… until death do us part. ❤️💍</p>
+
+<P>Ke a go rata, I really do, Always have & Always will Mr Mamelo MJR Nonofo Kalanke 🥺🤍</P>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
